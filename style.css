@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(135deg,
+            #160b38,
+            #32147a,
+            #1768a8);
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Main Container */
+
+.container {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+
+/* Stopwatch Card */
+
+.stopwatch-card {
+    width: 100%;
+    max-width: 700px;
+
+    padding: 45px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35);
+
+    text-align: center;
+}
+
+
+/* Heading */
+
+.tag {
+    color: #62d9ff;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+}
+
+.heading h1 {
+    font-size: clamp(42px, 7vw, 65px);
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #d5d5d5;
+
+    font-size: 16px;
+
+    margin-bottom: 40px;
+}
+
+
+/* Display */
+
+.display-container {
+    padding: 35px 20px;
+
+    background: rgba(0, 0, 0, 0.2);
+
+    border-radius: 18px;
+
+    margin-bottom: 30px;
+}
+
+#display {
+    font-family: "Courier New", monospace;
+
+    font-size: clamp(38px, 8vw, 65px);
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+#status {
+    margin-top: 12px;
+
+    color: #62d9ff;
+
+    font-size: 14px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+}
+
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-bottom: 40px;
+}
+
+.btn {
+    border: none;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+
+    opacity: 0.9;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.start {
+    background: #4ade80;
+
+    color: #10251a;
+}
+
+.pause {
+    background: #facc15;
+
+    color: #332900;
+}
+
+.lap {
+    background: #60a5fa;
+
+    color: #071c38;
+}
+
+.reset {
+    background: #f87171;
+
+    color: #3b0808;
+}
+
+
+/* Lap Section */
+
+.lap-section {
+    text-align: left;
+
+    background: rgba(0, 0, 0, 0.15);
+
+    border-radius: 18px;
+
+    padding: 25px;
+}
+
+.lap-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding-bottom: 15px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.15);
+}
+
+.lap-heading h2 {
+    font-size: 22px;
+}
+
+#lapCount {
+    color: #62d9ff;
+
+    font-size: 14px;
+}
+
+
+/* Individual Lap */
+
+.lap-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 14px 5px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.08);
+}
+
+.lap-number {
+    color: #62d9ff;
+
+    font-weight: bold;
+}
+
+.lap-time {
+    font-family: "Courier New", monospace;
+
+    font-weight: bold;
+}
+
+.empty-message {
+    color: #aaa;
+
+    text-align: center;
+
+    padding: 25px 0;
+
+    font-size: 14px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+
+    padding: 20px;
+
+    color: #cfcfcf;
+
+    font-size: 13px;
+}
+
+
+/* Tablet */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .stopwatch-card {
+        padding: 30px 20px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        flex: 1 1 40%;
+
+        padding: 12px 15px;
+    }
+
+    .display-container {
+        padding: 25px 10px;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+    .stopwatch-card {
+        padding: 25px 15px;
+    }
+
+    #display {
+        font-size: 30px;
+
+        letter-spacing: 1px;
+    }
+
+    .btn {
+        font-size: 13px;
+    }
+
+}

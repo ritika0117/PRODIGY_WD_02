@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stopwatch | Prodigy InfoTech</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="stopwatch-card">
+
+            <div class="heading">
+                <p class="tag">PRODIGY INFOTECH</p>
+
+                <h1>Stopwatch</h1>
+
+                <p class="subtitle">
+                    Track your time with precision
+                </p>
+            </div>
+
+
+            <!-- Stopwatch Display -->
+
+            <div class="display-container">
+
+                <div id="display">
+                    00:00:00.00
+                </div>
+
+                <div id="status">
+                    Ready
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <button id="startBtn" class="btn start">
+                    Start
+                </button>
+
+                <button id="pauseBtn" class="btn pause">
+                    Pause
+                </button>
+
+                <button id="lapBtn" class="btn lap">
+                    Lap
+                </button>
+
+                <button id="resetBtn" class="btn reset">
+                    Reset
+                </button>
+
+            </div>
+
+
+            <!-- Lap Section -->
+
+            <div class="lap-section">
+
+                <div class="lap-heading">
+
+                    <h2>Lap Times</h2>
+
+                    <span id="lapCount">
+                        0 Laps
+                    </span>
+
+                </div>
+
+                <div id="laps">
+                    <p class="empty-message">
+                        No lap times recorded yet.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>
+            Built with HTML, CSS & JavaScript
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
