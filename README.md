@@ -40,7 +40,7 @@ A responsive and interactive stopwatch web application developed as part of my W
 
 ## Live Demo
 
-Add your GitHub Pages link here.
+[View Live Stopwatch](https://ritika0117.github.io/PRODIGY_WD_02/)
 
 ## Project Preview
 
