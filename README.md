@@ -46,18 +46,23 @@ Add your GitHub Pages link here.
 
 ## 📸 Screenshots
 
-### Desktop View
+## Project Preview
 
-![Desktop View](Stopwatch at zero.png)
-![Desktop View](Stopwatch paused.png)
+### 📸 Screenshots
 
-### Tablet View
+#### Desktop View
 
-![Tablet View](iPad responsive view.png)
+![Stopwatch at Zero](screenshots/stopwatch-zero.png)
 
-### Mobile View
+![Stopwatch Paused](screenshots/stopwatch-paused.png)
 
-![Mobile View](Mobile responsive view.png)
+#### Tablet View
+
+![Tablet Responsive View](screenshots/ipad-responsive.png)
+
+#### Mobile View
+
+![Mobile Responsive View](screenshots/mobile-responsive.png)
 
 ## Internship
 
